@@ -1,0 +1,25 @@
+<!doctype html>
+<html>
+  <head>
+    <title><%=shopName%></title>
+    <link rel="stylesheet" href="/style.css">
+  </head>
+  <body>
+    <div class="page">
+      <h1>About <%= shopName %></h1>
+
+      <h2>Our Shop Locations</h2>
+      <ul>
+        <% shops.forEach(function(shop) { %>
+          <li>
+            <p>
+            <strong><%= shop.name %></strong><br>
+            Manager: <%= shop.manager %><br>
+            Address: <%= shop.address %>
+            </p>
+          </li>
+        <% }) %>
+      </ul>
+    </div>
+  </body>
+</html>
